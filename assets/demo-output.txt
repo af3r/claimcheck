@@ -1,0 +1,4 @@
+{"mode": "v1", "claims": 17, "planted_false": 8, "false_caught": 0, "false_alarms": 0, "unverifiable": 0, "model_calls": 0, "input_tokens": 0, "output_tokens": 0, "tool_errors": 0, "latency_ms": 0.1}
+{"mode": "v2", "claims": 17, "planted_false": 8, "false_caught": 8, "false_alarms": 0, "unverifiable": 0, "model_calls": 17, "input_tokens": 3039, "output_tokens": 234, "tool_errors": 1, "latency_ms": 897.9}
+{"mode": "v3", "claims": 17, "planted_false": 8, "false_caught": 8, "false_alarms": 0, "unverifiable": 0, "model_calls": 3, "input_tokens": 562, "output_tokens": 41, "tool_errors": 1, "latency_ms": 181.1}
+wrote /tmp/demo-results.json
